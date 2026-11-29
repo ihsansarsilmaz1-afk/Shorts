@@ -2531,5 +2531,153 @@
     "video_path": null,
     "published": false,
     "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-09-17",
+    "topic": "[NEWS] Two staff killed in Israeli strike on Gaza medical clinic, MSF says: Here's What It Means for the World",
+    "title": "Gaza Clinic Hit: UN WAR CRIMES?",
+    "script_path": "batch_output/2026-09-17/script.json",
+    "video_path": "batch_output/2026-09-17/short.mp4",
+    "audio_path": "batch_output/2026-09-17/narration.mp3",
+    "thumbnail_path": "batch_output/2026-09-17/thumbnail.png",
+    "language": "en",
+    "published": false,
+    "engagement_pack": {
+      "pinned_comment": "⚡ Hot take: What happens next?\n\n🔴 Full-scale war\n🟡 Cold war standoff\n🟢 Peace deal\n\nVote below! Most get this WRONG 👇",
+      "community_poll": {
+        "text": "🔥 After watching today's analysis on Gaza Clinic Hit: UN WAR CRIMES?... What's YOUR prediction?",
+        "poll_options": [
+          "Full escalation 💥",
+          "Diplomatic solution 🤝",
+          "Status quo continues",
+          "Something nobody expects 🔮"
+        ]
+      },
+      "debate_starter": "",
+      "prediction_game": "🧠 INTEL TEST: Based on this briefing...\n\nWhat would YOU do as commander-in-chief?\nMost strategic answer wins! 🎖️👇"
+    },
+    "score": 52
+  },
+  {
+    "scheduled_date": "2026-09-18",
+    "topic": "[NEWS] Areas near Bahrain US military base largely deserted months after Iran: Here's What It Means for the World",
+    "title": "Iran's Bahrain Shadow: A New Global Threat",
+    "script_path": "batch_output/2026-09-18/script.json",
+    "video_path": "batch_output/2026-09-18/short.mp4",
+    "audio_path": "batch_output/2026-09-18/narration.mp3",
+    "thumbnail_path": "batch_output/2026-09-18/thumbnail.png",
+    "language": "en",
+    "published": false,
+    "engagement_pack": {
+      "pinned_comment": "⚡ Hot take: What happens next?\n\n🔴 Full-scale war\n🟡 Cold war standoff\n🟢 Peace deal\n\nVote below! Most get this WRONG 👇",
+      "community_poll": {
+        "text": "🔥 After watching today's analysis on Iran's Bahrain Shadow: A New Global Thre... What's YOUR prediction?",
+        "poll_options": [
+          "Full escalation 💥",
+          "Diplomatic solution 🤝",
+          "Status quo continues",
+          "Something nobody expects 🔮"
+        ]
+      },
+      "debate_starter": "",
+      "prediction_game": "⚡ 30-SECOND CHALLENGE: After watching this video...\n\nWhat's the ONE thing that could change everything?\nBest answer gets pinned! 📌👇"
+    },
+    "score": 57
+  },
+  {
+    "scheduled_date": "2026-09-19",
+    "topic": "[NEWS] Why US Military 'Fears' Iranian Missiles & Drones; IRGC Claims Trump Build Changes Everything",
+    "title": "Iran's IRGC Just Changed the Game!",
+    "script_path": "batch_output/2026-09-19/script.json",
+    "video_path": "batch_output/2026-09-19/short.mp4",
+    "audio_path": "batch_output/2026-09-19/narration.mp3",
+    "thumbnail_path": "batch_output/2026-09-19/thumbnail.png",
+    "language": "en",
+    "published": false,
+    "engagement_pack": {
+      "pinned_comment": "🔥 Bold prediction time: How does this end?\n\nA) Escalation 💥\nB) Diplomacy 🤝\nC) Surprise twist 🔄\n\nDrop your answer! 👇",
+      "community_poll": {
+        "text": "🔥 After watching today's analysis on Iran's IRGC Just Changed the Game!... What's YOUR prediction?",
+        "poll_options": [
+          "Full escalation 💥",
+          "Diplomatic solution 🤝",
+          "Status quo continues",
+          "Something nobody expects 🔮"
+        ]
+      },
+      "debate_starter": "",
+      "prediction_game": "⚡ 30-SECOND CHALLENGE: After watching this video...\n\nWhat's the ONE thing that could change everything?\nBest answer gets pinned! 📌👇"
+    },
+    "score": 60
+  },
+  {
+    "scheduled_date": "2026-09-20",
+    "topic": "[NEWS] Iran Bleeds US Military Dry; IRGC Wipes Out MQ: Here's What It Means for the World",
+    "title": "Iran's IRGC Strike: US Eagle Grounded",
+    "script_path": "batch_output/2026-09-20/script.json",
+    "video_path": "batch_output/2026-09-20/short.mp4",
+    "audio_path": "batch_output/2026-09-20/narration.mp3",
+    "thumbnail_path": "batch_output/2026-09-20/thumbnail.png",
+    "language": "en",
+    "published": false,
+    "engagement_pack": {
+      "pinned_comment": "🎯 Prediction challenge: Only 5% get this right!\n\nWhat's the REAL endgame here? Comment your theory 👇",
+      "community_poll": {
+        "text": "🔥 After watching today's analysis on Iran's IRGC Strike: US Eagle Grounded... What's YOUR prediction?",
+        "poll_options": [
+          "Full escalation 💥",
+          "Diplomatic solution 🤝",
+          "Status quo continues",
+          "Something nobody expects 🔮"
+        ]
+      },
+      "debate_starter": "",
+      "prediction_game": "🧠 INTEL TEST: Based on this briefing...\n\nWhat would YOU do as commander-in-chief?\nMost strategic answer wins! 🎖️👇"
+    },
+    "score": 46
+  },
+  {
+    "scheduled_date": "2026-09-21",
+    "topic": "[NEWS] What Over 200 US lawmakers to back sanctions bill over West Bank settler vi Really Means for the Future",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-09-22",
+    "topic": "[NEWS] Iran Should Be Ashamed: The Analysis Nobody Is Giving You",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-09-23",
+    "topic": "[NEWS] Why Iran's Underground Construction Raises Nuclear Alarm Changes Everything",
+    "title": "Iran's Nuclear Tunnel Network Fuels Global Fear",
+    "script_path": "batch_output/2026-09-23/script.json",
+    "video_path": "batch_output/2026-09-23/short.mp4",
+    "audio_path": "batch_output/2026-09-23/narration.mp3",
+    "thumbnail_path": "batch_output/2026-09-23/thumbnail.png",
+    "language": "en",
+    "published": false,
+    "engagement_pack": {
+      "pinned_comment": "🎯 Prediction challenge: Only 5% get this right!\n\nWhat's the REAL endgame here? Comment your theory 👇",
+      "community_poll": {
+        "text": "🔥 After watching today's analysis on Iran's Nuclear Tunnel Network Fuels Glob... What's YOUR prediction?",
+        "poll_options": [
+          "Full escalation 💥",
+          "Diplomatic solution 🤝",
+          "Status quo continues",
+          "Something nobody expects 🔮"
+        ]
+      },
+      "debate_starter": "",
+      "prediction_game": "🔮 CRYSTAL BALL TIME: Iran's Nuclear Tunnel Network Fuels Glob\n\nComment your wildest theory about what happens next.\nWrong answers only 😂👇"
+    },
+    "score": 51
   }
 ]
